@@ -62,6 +62,19 @@ Paragraf 2 obsahuje legálne definície, na ktorých stojí celý mechanizmus po
 
 Okruh **zamestnancov** [písm. e)] je užší ako v pracovnom práve: zahŕňa len pracovný pomer a zmluvu o profesionálnom vykonávaní športu; dohody o prácach mimo pracovného pomeru nie sú zahrnuté. **Zamestnávateľ** [písm. g)] sa vymedzuje odkazom na zákon o sociálnom poistení, čo nadväzuje na financovanie podpory z poistného (Čl. III).
 
+
+<a name="jud-sk-3273571bbbccc820f4e1"></a>
+
+**Judikatúra — § 2**
+
+[Správny súd v Bratislave · 16Sas/26/2023 · 2026-04-23 · ECLI:SK:SPSBA:2026:0723101239.2](judikatura/e51166184e892c1fd879a1c4.md)
+
+**Relevantné odôvodnenie**
+
+> Správny súd preto konštatuje, že v zásade výstižné, hoci skutočne stručné, sú závery žalovaného, že v prípade žalobcu zapríčinil nemožnosť prideľovať svojim zamestnancom prácu práve jeho zmluvný partner v dôsledku preventívnej odstávky IT siete, čo nenapĺňa legálno – definičné znaky pojmu vonkajší faktor v zmysle § 2 písm. c) zákona č. 215/2021 Z. z. a preto mu poskytnutie podpory neprináleží.
+
+**Význam pre ustanovenie** — Správny súd v posudzovanom prípade nepovažoval preventívnu odstávku siete zmluvného partnera za vonkajší faktor podľa § 2 písm. c), preto nepriznal žalobcovi nárok na podporu.
+
 ### § 3 — Podmienky poskytnutia podpory
 
 **Znenie predpisu:**
